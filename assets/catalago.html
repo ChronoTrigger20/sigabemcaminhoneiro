@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo | AutoPeças Siga Bem Caminhoneiro</title>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="icon" href="/assets/img/favicon-32x32 logo.png" type="image/x-icon">
+
+</head>
+<body>
+  <header>
+    <nav class="menu">
+      <!-- LOGO COM A IMAGEM -->
+      <a href="index.html" class="logo">
+        <img src="/assets/img/logo.png" alt="Logo Auto Peças Siga Bem" style="height:60px;">
+      </a>
+      <button class="menu-toggle" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="menu-items" id="menuItems">
+        <li><a href="index.html" class="ativo">Início</a></li>
+        <li><a href="/assets/catalago.html">Catálogo</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="catalogo">
+    <h1>Catálogo de Peças</h1>
+    <input type="text" id="busca" placeholder="🔍 Buscar peça..." oninput="filtrarPecas()">
+
+    <div class="produtos" id="produtos-container">
+      <!-- Produtos serão inseridos pelo JS -->
+    </div>
+    <div class="produtos" id="produtos-container">
+  <!-- Produtos serão inseridos pelo JS -->
+</div>
+
+  </section>
+  <footer>
+    <p>© 2025 AutoPeças Siga Bem Caminhoneiro.</p>
+  </footer>
+  <!-- BOTÃO VOLTAR AO TOPO - ESTILO PLACA DE TRÂNSITO COM IMAGEM -->
+  <!-- Coloque a imagem da placa em: /assets/img/placa-topo.png -->
+  <button id="voltarAoTopo" title="Voltar ao topo" style="background-image: url('/assets/img/placa-topo.png');"></button>
+  <!-- BOTÃO FLUTUANTE DO CARRINHO -->
+  <div class="carrinho-flutuante" onclick="toggleCarrinho()">
+    🛒 <span id="contador-carrinho">0</span>
+  </div>
+
+  <!-- CARRINHO LATERAL -->
+  <aside id="carrinho">
+    <h2>🛒 Seu Carrinho</h2>
+    <ul id="lista-carrinho"></ul>
+    <p id="total-carrinho"><strong>Total:</strong> R$ 0,00</p>
+    <button id="finalizar-btn" onclick="finalizarCompra()">Finalizar Compra</button>
+  </aside>
+  <script src="/assets/js/script.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</body>
+</html>
